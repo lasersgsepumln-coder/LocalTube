@@ -1,0 +1,10 @@
+localTube es un reproductor y organizador de videos locales para Android diseñado para funcionar sin conexión a Internet y sin anuncios.
+
+Funciones destacadas:
+* Importación y vinculación segura de carpetas mediante Storage Access Framework (sin duplicar archivos).
+* Reproductor real con AndroidX Media3 / ExoPlayer: gestos de brillo y volumen, velocidad variable, pistas de audio y subtítulos, marcadores, temporizador y mini reproductor.
+* Playlists automáticas y personalizadas, reordenamiento y colecciones inteligentes por reglas.
+* localAI con modo AI Offline (bot local de órdenes 100 % desconectado) y modo opcional Chat Gemini.
+* localBackup con verificación de integridad SHA-256 compatible con almacenamiento interno, externo y USB-C.
+* Personalización completa de temas, acentos, efecto Glass, secciones de Inicio y pestañas.
+* Estadísticas locales sin recopilación de datos ni cuentas obligatorias.
