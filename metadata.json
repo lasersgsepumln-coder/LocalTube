@@ -1,0 +1,6 @@
+{
+  "name": "localTube",
+  "description": "Tu YouTube local sin conexión: biblioteca multimedia, reproductor Media3, playlists, colecciones inteligentes, respaldos SAF y asistente localAI con Gemini y modo Offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
